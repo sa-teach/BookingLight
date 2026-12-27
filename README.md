@@ -1,8 +1,8 @@
 # BookingLight — Short-Term Rental Microservices Lab
 
-![.NET 10](https://shields.io)
-![YARP](https://shields.io)
-![License](https://shields.io)
+![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![YARP](https://img.shields.io/badge/Gateway-YARP-0078D4?style=for-the-badge)
+
 
 **BookingLight** is a hands-on educational starter template for 3rd-year software engineering students learning microservices architecture on **.NET 10**.
 
