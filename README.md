@@ -1,3 +1,18 @@
+# BookingLight — Short-Term Rental Microservices Lab
+
+![.NET 10](https://shields.io)
+![YARP](https://shields.io)
+![License](https://shields.io)
+
+**BookingLight** is a hands-on educational starter template for 3rd-year software engineering students learning microservices architecture on **.NET 10**.
+
+### Key Learning Objectives
+- **API Gateway Routing:** Configuring reverse proxy routes and clusters via **YARP** (`Gateway.API`).
+- **Microservice Business Logic:** Implementing date-overlap validation and persistence in `Bookings.API` using **EF Core InMemory**.
+- **Git Workflow:** Practicing branch isolation, atomic commits, and Pull Request code reviews.
+
+---
+
 # BookingLight — сервис краткосрочной аренды жилья
 
 Учебный проект для студентов 3 курса по изучению микросервисной архитектуры на платформе **.NET 10**.
@@ -41,12 +56,14 @@
 
 ### ⚠️ Правила работы с Git
 
-Прямые коммиты в ветку `master` **категорически запрещены**.
+Прямые коммиты в ветку `master` **запрещены**.
 
-1. Склонируйте репозиторий. Если прав на запись нет, сначала сделайте **Fork** и работайте в своём форке.
-2. Создайте рабочую ветку от `master` с названием `feature/bookings-implementation`.
-3. Вся работа ведётся только в этой ветке. Коммитьте небольшими логичными частями с понятными сообщениями (например, `Add YARP route for bookings`).
-4. Сдача происходит через **Pull Request** из вашей ветки в `master`.
+1. Нажмите кнопку **Use this template** → **Create a new repository** в правом верхнем углу, чтобы создать личную копию проекта.
+2. Добавьте преподавателя (`@sa-teach`) в **Settings → Collaborators** вашего репозитория для проверки работы.
+3. Склонируйте свой репозиторий и создайте от `master` рабочую ветку `feature/bookings-implementation`.
+4. Ведите разработку только в этой ветке, разбивая изменения на логичные коммиты (например, `feat: add YARP route for bookings`).
+5. Для сдачи откройте **Pull Request** из `feature/bookings-implementation` в `master` внутри своего репозитория и отправьте ссылку на PR преподавателю.
+
 
 ---
 
@@ -136,13 +153,13 @@ dotnet dev-certs https --trust
 ```http
 @host = https://localhost:5000
 
-### Список объявлений
+### 1. Список объявлений
 GET {{host}}/api/announcements
 
-### Бронирования объявления (сначала пусто)
+### 2. Бронирования объявления (сначала пусто)
 GET {{host}}/api/bookings/announcement/11111111-1111-1111-1111-111111111111
 
-### Создать бронь
+### 3. Создать бронь (базовый успешный сценарий)
 POST {{host}}/api/bookings
 Content-Type: application/json
 
@@ -200,11 +217,6 @@ Content-Type: application/json
 ## 📄 Лицензия
 
 Проект распространяется под лицензией MIT (см. [LICENSE.txt](LICENSE.txt)).
-
-
-# BookingLight - Сервис краткосрочной аренды жилья
-
-Учебный проект для студентов 3 курса по изучению микросервисной архитектуры на платформе **.NET 10**.
 
 ---
 
